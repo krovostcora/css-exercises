@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+.odd_number{
+    background-color: darksalmon;
+    font-family: Verdana, DejaVu Sans, sans-serif;
+}
+
+#second_number{
+    color: aqua;
+    font-size: 36px;
+}
+
+#forth_number{
+    background-color: rgb(127, 255, 212);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.third {
+    font-size: 24px;
+}
